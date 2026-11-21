@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerPatternDatabase.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

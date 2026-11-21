@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\main.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\main.cpp.obj -c D:\\RubiksCubeSolver\\main.cpp",
+  "file": "D:/RubiksCubeSolver/main.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube.cpp.obj -c D:\\RubiksCubeSolver\\Model\\RubiksCube.cpp",
+  "file": "D:/RubiksCubeSolver/Model/RubiksCube.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube1dArray.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube1dArray.cpp.obj -c D:\\RubiksCubeSolver\\Model\\RubiksCube1dArray.cpp",
+  "file": "D:/RubiksCubeSolver/Model/RubiksCube1dArray.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube1dArray.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube3dArray.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCube3dArray.cpp.obj -c D:\\RubiksCubeSolver\\Model\\RubiksCube3dArray.cpp",
+  "file": "D:/RubiksCubeSolver/Model/RubiksCube3dArray.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube3dArray.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCubeBitboard.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\Model\\RubiksCubeBitboard.cpp.obj -c D:\\RubiksCubeSolver\\Model\\RubiksCubeBitboard.cpp",
+  "file": "D:/RubiksCubeSolver/Model/RubiksCubeBitboard.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCubeBitboard.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\CornerDBMaker.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\CornerDBMaker.cpp.obj -c D:\\RubiksCubeSolver\\PatternDatabases\\CornerDBMaker.cpp",
+  "file": "D:/RubiksCubeSolver/PatternDatabases/CornerDBMaker.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerDBMaker.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\CornerPatternDatabase.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\CornerPatternDatabase.cpp.obj -c D:\\RubiksCubeSolver\\PatternDatabases\\CornerPatternDatabase.cpp",
+  "file": "D:/RubiksCubeSolver/PatternDatabases/CornerPatternDatabase.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerPatternDatabase.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\NibbleArray.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\NibbleArray.cpp.obj -c D:\\RubiksCubeSolver\\PatternDatabases\\NibbleArray.cpp",
+  "file": "D:/RubiksCubeSolver/PatternDatabases/NibbleArray.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/NibbleArray.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\PatternDatabase.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\PatternDatabase.cpp.obj -c D:\\RubiksCubeSolver\\PatternDatabases\\PatternDatabase.cpp",
+  "file": "D:/RubiksCubeSolver/PatternDatabases/PatternDatabase.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/PatternDatabase.cpp.obj"
+},
+{
+  "directory": "D:/RubiksCubeSolver/cmake-build-debug",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\math.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\RubiksCubeSolver.dir\\PatternDatabases\\math.cpp.obj -c D:\\RubiksCubeSolver\\PatternDatabases\\math.cpp",
+  "file": "D:/RubiksCubeSolver/PatternDatabases/math.cpp",
+  "output": "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/math.cpp.obj"
+}
+]

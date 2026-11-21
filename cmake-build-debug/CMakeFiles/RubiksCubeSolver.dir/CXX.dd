@@ -1,0 +1,21 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/RubiksCubeSolver.dir/main.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube1dArray.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube3dArray.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCubeBitboard.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerDBMaker.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerPatternDatabase.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/NibbleArray.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/PatternDatabase.cpp.obj: dyndep
+
+build CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/math.cpp.obj: dyndep
+

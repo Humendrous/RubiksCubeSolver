@@ -1,0 +1,72 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "D:/RubiksCubeSolver/cmake-build-debug",
+	"dir-cur-src" : "D:/RubiksCubeSolver",
+	"dir-top-bld" : "D:/RubiksCubeSolver/cmake-build-debug",
+	"dir-top-src" : "D:/RubiksCubeSolver",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "D:/RubiksCubeSolver/cmake-build-debug/CMakeFiles/RubiksCubeSolver.dir",
+	"sources" : 
+	{
+		"CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/Model/RubiksCube.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube1dArray.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/Model/RubiksCube1dArray.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCube3dArray.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/Model/RubiksCube3dArray.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCubeBitboard.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/Model/RubiksCubeBitboard.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerDBMaker.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/PatternDatabases/CornerDBMaker.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/CornerPatternDatabase.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/PatternDatabases/CornerPatternDatabase.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/NibbleArray.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/PatternDatabases/NibbleArray.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/PatternDatabase.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/PatternDatabases/PatternDatabase.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/PatternDatabases/math.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/PatternDatabases/math.cpp"
+		},
+		"CMakeFiles/RubiksCubeSolver.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/RubiksCubeSolver/main.cpp"
+		}
+	}
+}

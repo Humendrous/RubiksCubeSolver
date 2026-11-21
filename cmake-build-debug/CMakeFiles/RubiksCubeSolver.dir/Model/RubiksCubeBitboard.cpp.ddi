@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/RubiksCubeSolver.dir/Model/RubiksCubeBitboard.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}
